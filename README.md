@@ -24,7 +24,7 @@ stack) with editorial display typography on a warm dark palette.
 ├── index.html                 # the whole page
 ├── css/styles.css             # design tokens + all styling
 ├── js/main.js                 # nav, scroll-spy, reveals
-├── images/                    # project artwork
+├── og-image.png               # 1200x630 social preview card
 ├── Aditya_Sharma_Resume.pdf   # linked from the header and hero
 └── favicon.ico
 ```
