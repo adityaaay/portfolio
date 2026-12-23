@@ -209,7 +209,7 @@
 
         var line = header.offsetHeight / 2, light = false, current = '';
         themed.forEach(function (s) {
-            if (s.getBoundingClientRect().top <= line + 30) {
+            if (s.getBoundingClientRect().top <= line) {
                 light = s.classList.contains('light');
                 current = s.id === 'dayjob' ? 'projects' : s.id;
             }
