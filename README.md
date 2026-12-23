@@ -1,6 +1,6 @@
 # Portfolio
 
-Personal site for **Aditya Sharma**, New York. Python pipelines, SQL Server reporting and internal data tools.
+Personal site for **Aditya Sharma**, data engineer in New York.
 
 **Live:** https://adityaaay.github.io/portfolio/
 
@@ -16,7 +16,7 @@ match rate climbs as you move through it.
 
 - **Type:** the system font on Apple devices (San Francisco), Inter elsewhere
 - **JS:** canvas hero, pinned scroll scenes, count-ups, a case-study carousel, scroll-spy navigation and a mobile menu
-- **Illustrations:** the dot grids and bars are drawings, not plotted data
+- **Graphics:** the catalog dots and refresh bars are drawn to scale; the file gate is an illustration
 - **Accessibility:** skip link, visible focus rings, `prefers-reduced-motion` honored, and a mobile nav whose closed state is gated on `pointer-events` so it can never intercept taps while hidden
 
 ## Structure

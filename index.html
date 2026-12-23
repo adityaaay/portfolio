@@ -4,22 +4,22 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Aditya Sharma, New York. Python pipelines, SQL Server reporting and internal data tools.">
-    <title>Aditya Sharma — Data Pipelines, SQL &amp; Python</title>
+    <meta name="description" content="Aditya Sharma. Data engineer in New York. Python and SQL Server ETL pipelines, data quality checks, dbt and AWS.">
+    <title>Aditya Sharma — Data Engineer</title>
 
     <!-- Absolute URLs: link-preview crawlers do not resolve relative paths -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://adityaaay.github.io/portfolio/">
-    <meta property="og:title" content="Aditya Sharma — Data Pipelines, SQL &amp; Python">
-    <meta property="og:description" content="Python pipelines, SQL Server reporting and internal data tools. New York.">
+    <meta property="og:title" content="Aditya Sharma — Data Engineer">
+    <meta property="og:description" content="Data engineer in New York. Python and SQL Server ETL pipelines, data quality checks, dbt and AWS.">
     <meta property="og:image" content="https://adityaaay.github.io/portfolio/og-image.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="Aditya Sharma, New York. Python pipelines, SQL Server reporting and internal data tools.">
+    <meta property="og:image:alt" content="Aditya Sharma. Data engineer in New York. Python and SQL Server ETL pipelines, data quality checks, dbt and AWS.">
 
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Aditya Sharma — Data Pipelines, SQL &amp; Python">
-    <meta name="twitter:description" content="Python pipelines, SQL Server reporting and internal data tools. New York.">
+    <meta name="twitter:title" content="Aditya Sharma — Data Engineer">
+    <meta name="twitter:description" content="Data engineer in New York. Python and SQL Server ETL pipelines, data quality checks, dbt and AWS.">
     <meta name="twitter:image" content="https://adityaaay.github.io/portfolio/og-image.png">
 
     <meta name="theme-color" content="#000000">
@@ -27,7 +27,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..700&display=swap" rel="stylesheet">
-    <link href="css/styles.css" rel="stylesheet">
+    <link href="css/styles.css?v=20261223c" rel="stylesheet">
 </head>
 
 <body>
@@ -71,7 +71,7 @@
                         <a href="Aditya_Sharma_Resume.pdf" class="btn btn-line">Resume</a>
                     </div>
                 </div>
-                <p class="lede" id="lede">I build the Python pipelines, SQL Server reporting and internal tools that product teams at an auto parts manufacturer work from, with checks that stop bad data before anyone has to act on it.</p>
+                <p class="lede" id="lede">I build the Python and SQL Server pipelines that product teams at an auto parts manufacturer work from, with checks that stop bad data before anyone has to act on it.</p>
             </div>
         </section>
 
@@ -80,20 +80,23 @@
             <div class="wrap bento">
                 <div class="tile tile-wide">
                     <div>
-                        <h2 class="tile-label">Vehicle coverage</h2>
-                        <p class="figure"><span data-count="31.9" data-decimals="1">31.9</span>M</p>
-                        <p class="figure-cap">vehicles in Mexico compared with the parts catalog each quarter to find gaps</p>
+                        <h2 class="tile-label">System migration</h2>
+                        <p class="figure"><span data-count="4.4" data-decimals="1">4.4</span>M</p>
+                        <p class="figure-cap">catalog records reconciled daily during a product system migration</p>
                     </div>
-                    <div class="matrix" id="coverage" aria-hidden="true"></div>
+                    <div class="tile-plot">
+                        <div class="matrix" id="records" aria-hidden="true"></div>
+                        <p class="plot-key">Each dot is 10,000 records. The blue one is a day of mismatches at the start, about 10,000, since driven down.</p>
+                    </div>
                 </div>
 
                 <div class="tile">
-                    <h2 class="tile-label">Target parts refresh</h2>
-                    <p class="figure">Daily</p>
-                    <p class="figure-cap">was weekly, from a workbook exported by hand</p>
-                    <div class="cadence" aria-hidden="true">
-                        <div class="cadence-row"><span>Before</span><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-                        <div class="cadence-row now"><span>Now</span><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div>
+                    <h2 class="tile-label">Pipeline refresh</h2>
+                    <p class="figure">−<span data-count="40">40</span>%</p>
+                    <p class="figure-cap">latency, after moving SSIS and Access workflows to Python</p>
+                    <div class="bars" aria-hidden="true">
+                        <div><span>Before</span><i></i></div>
+                        <div class="now"><span>Now</span><i></i></div>
                     </div>
                 </div>
 
@@ -118,8 +121,8 @@
             </div>
 
             <ul class="ribbon" id="ribbon" aria-label="Main tools">
-                <li>Python</li><li>SQL Server</li><li>T-SQL</li><li>pandas</li><li>pyodbc</li><li>Flask</li><li>SSIS / DTSX</li>
-                <li>Power BI</li><li>Copilot Studio</li><li>dbt</li><li>DuckDB</li><li>Claude API</li><li>AWS</li><li>GitHub Actions</li>
+                <li>Python</li><li>SQL Server</li><li>T-SQL</li><li>dbt</li><li>AWS</li><li>SSIS / DTSX</li><li>pandas</li>
+                <li>DuckDB</li><li>Apache Beam</li><li>GitHub Actions</li><li>pytest</li><li>Power BI</li><li>Flask</li><li>Claude API</li>
             </ul>
         </section>
 
@@ -138,12 +141,14 @@
                         <p class="role-date">May 2023 — Present</p>
                     </div>
                     <ul class="role-points">
-                        <li>Built a Python pipeline from FileMaker to SQL Server that replaced a <strong>weekly</strong> manual export with a <strong>daily</strong> load, with rollback on failure and status alerts.</li>
+                        <li>Re-architected legacy SSIS and MS Access workflows into Python ETL pipelines loading a SQL Server data warehouse, cutting refresh latency by about <strong>40%</strong>.</li>
+                        <li>Led data validation for a product information system migration, reconciling the full <strong>4.4 million-record</strong> catalog daily. The checks surfaced about <strong>10,000 daily mismatches</strong> at the outset, which I drove down.</li>
+                        <li>Built a Python pipeline from FileMaker to SQL Server that replaced a <strong>weekly</strong> manual export with a <strong>daily</strong> load, with transactional rollback on failure and status alerts.</li>
                         <li>Automated weekly retailer feeds of about <strong>330,000 rows</strong> in Python, with file, blank-row and row-count checks that stop bad loads before they reach the warehouse.</li>
                         <li>Built a coverage database that compares the parts catalog with <strong>31.9 million vehicles</strong> in the Mexico market and identifies coverage gaps each quarter.</li>
                         <li>Co-developed SQL cleanup processes for conflicting competitor part matches. The first production load cut flagged rows from about <strong>250,000 to about 100</strong>.</li>
                         <li>Built <strong>more than 20</strong> Python tools and Flask web applications, including a prototype read-only explorer for the team's databases.</li>
-                        <li>Developed sales growth reporting for product managers across several categories, and enhanced Power BI and Excel KPI reporting for about 20 of them.</li>
+                        <li>Rebuilt a retailer line review from Access and Excel in Python and SQL, processing about 2,700 SKUs in about <strong>two minutes</strong>.</li>
                         <li>Mentored two summer interns, who each built an AI assistant.</li>
                     </ul>
                 </article>
@@ -192,7 +197,7 @@
                         <p>Where is failure demand outrunning an aftermarket parts catalog? This platform joins
                             1.35 million real NHTSA recall and complaint records to a synthetic parts catalog, then
                             scores every vehicle and part category by how much demand goes unserved.</p>
-                        <p class="proj-stack">Python · DuckDB · dbt · pandera · Streamlit · Claude API · GitHub Actions</p>
+                        <p class="proj-stack">Python · dbt · DuckDB · pandera · Streamlit · Claude API · GitHub Actions</p>
                         <a class="proj-link" href="https://github.com/adityaaay/fitment-and-recall-intelligence" target="_blank" rel="noopener">
                             GitHub <span aria-hidden="true">↗</span>
                         </a>
@@ -205,11 +210,22 @@
                         <dl class="proj-facts">
                             <div><dt>Recall rows matched to a vehicle model</dt><dd>44.7% <span aria-label="to">→</span> 93.7%</dd></div>
                             <div><dt>dbt models and data tests</dt><dd>19 <span aria-hidden="true">/</span> 50</dd></div>
-                            <div><dt>Questions used to score the read-only SQL analyst</dt><dd>15</dd></div>
+                            <div><dt>Full refresh, with every model rebuilt and test run</dt><dd>47 seconds</dd></div>
                         </dl>
                     </div>
                 </article>
                 </div></div>
+            </div>
+
+            <div class="wrap flow-wrap">
+                <h3 class="sub-head">From raw file to trusted answer</h3>
+                <ol class="flow">
+                    <li><h4>Ingest</h4><p>Incremental, idempotent loads from NHTSA flat files and a rate-limited REST API. Unchanged files are skipped, new columns are logged as schema drift, and personal data never lands.</p></li>
+                    <li><h4>Validate</h4><p>Data contracts check every catalog row. Bad rows go to quarantine with their reasons, and the row counts have to balance.</p></li>
+                    <li><h4>Model</h4><p>A dbt star schema with SCD Type 2 history on DuckDB, from bronze through staging to marts, guarded by 50 data tests.</p></li>
+                    <li><h4>Serve</h4><p>A Streamlit dashboard, plus a read-only Claude analyst that shows the SQL behind each answer, with 15 benchmark questions to score it.</p></li>
+                </ol>
+                <p class="flow-note">GitHub Actions runs 35 pytest tests and rebuilds a sample warehouse on every push.</p>
             </div>
         </section>
 
@@ -306,44 +322,42 @@
                     <div class="skill">
                         <h3>Pipelines &amp; ETL</h3>
                         <ul class="pills">
-                            <li>Python</li><li>pandas</li><li>pyodbc</li><li>openpyxl</li>
-                            <li>SSIS / DTSX</li><li>dbt</li><li>pandera</li><li>Apache Beam</li>
-                            <li>Task Scheduler</li><li>validation &amp; reconciliation</li>
+                            <li>Python</li><li>pandas</li><li>pyodbc</li><li>SSIS / DTSX</li><li>dbt</li>
+                            <li>Apache Beam</li><li>incremental loads</li><li>REST APIs</li><li>Task Scheduler</li>
                         </ul>
                     </div>
                     <div class="skill">
                         <h3>Databases &amp; modeling</h3>
                         <ul class="pills">
                             <li>SQL Server</li><li>T-SQL</li><li>stored procedures</li><li>DuckDB</li>
-                            <li>MongoDB</li><li>DynamoDB</li><li>OpenSearch</li>
-                            <li>star schema</li><li>SCD Type 2</li>
+                            <li>MongoDB</li><li>DynamoDB</li><li>star schema</li><li>SCD Type 2</li>
                         </ul>
                     </div>
                     <div class="skill">
-                        <h3>Apps &amp; reporting</h3>
+                        <h3>Data quality</h3>
+                        <ul class="pills">
+                            <li>validation</li><li>reconciliation</li><li>data contracts</li><li>pandera</li>
+                            <li>dbt tests</li><li>pytest</li><li>alerting</li>
+                        </ul>
+                    </div>
+                    <div class="skill">
+                        <h3>Cloud &amp; DevOps</h3>
+                        <ul class="pills">
+                            <li>AWS S3</li><li>Lambda</li><li>API Gateway</li><li>SQS</li><li>SNS</li><li>OpenSearch</li>
+                            <li>CloudFormation</li><li>CodePipeline</li><li>GitHub Actions</li><li>CI/CD</li><li>Git</li>
+                        </ul>
+                    </div>
+                    <div class="skill">
+                        <h3>Reporting &amp; apps</h3>
                         <ul class="pills">
                             <li>Power BI</li><li>Excel (VBA)</li><li>Flask</li><li>Streamlit</li>
                         </ul>
                     </div>
                     <div class="skill">
-                        <h3>AI</h3>
+                        <h3>AI &amp; languages</h3>
                         <ul class="pills">
-                            <li>Copilot Studio</li><li>Claude API</li><li>natural language to SQL</li>
-                            <li>Keras</li><li>TensorFlow</li><li>OpenCV</li>
-                        </ul>
-                    </div>
-                    <div class="skill">
-                        <h3>Cloud</h3>
-                        <ul class="pills">
-                            <li>AWS S3</li><li>Lambda</li><li>API Gateway</li><li>SQS</li><li>SNS</li>
-                            <li>CloudFormation</li><li>CodePipeline</li><li>Lex</li><li>Rekognition</li>
-                        </ul>
-                    </div>
-                    <div class="skill">
-                        <h3>Languages &amp; tooling</h3>
-                        <ul class="pills">
-                            <li>Python</li><li>SQL</li><li>Java</li><li>JavaScript</li>
-                            <li>Git</li><li>GitHub Actions</li><li>pytest</li>
+                            <li>Claude API</li><li>Copilot Studio</li><li>natural language to SQL</li>
+                            <li>Java</li><li>JavaScript</li>
                         </ul>
                     </div>
                 </div>
@@ -412,7 +426,7 @@
         </div>
     </footer>
 
-    <script src="js/main.js"></script>
+    <script src="js/main.js?v=20261223c"></script>
 </body>
 
 </html>

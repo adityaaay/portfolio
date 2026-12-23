@@ -46,8 +46,8 @@
         return Array.prototype.slice.call(el.children);
     }
 
-    var gaps = [17, 44, 71, 72, 99, 121, 138];
-    dots($('coverage'), 26 * 6, function (d, i) { if (gaps.indexOf(i) > -1) d.className = 'gap'; });
+    // to scale: 440 dots x 10,000 records = 4.4M, and one dot = 10,000 mismatches
+    dots($('records'), 440, function (d, i) { if (i === 292) d.className = 'miss'; });
     all('.gate i').forEach(function (d, i) { d.style.setProperty('--i', i); });
 
     // 200 cells, one per half percent. Lit in a shuffled but fixed order.
@@ -269,7 +269,7 @@
         });
     }, { rootMargin: '0px 0px -10% 0px' });
 
-    all('.tile, .role-points li, .sec-head, .sub-head, .case, .proj-grid .proj, .paper, .skill, .edu, .contact-form').forEach(function (el) {
+    all('.tile, .role-points li, .sec-head, .sub-head, .case, .proj-grid .proj, .paper, .skill, .edu, .flow, .contact-form').forEach(function (el) {
         var i = Array.prototype.indexOf.call(el.parentNode.children, el);
         if (el.matches('.tile, .case, .proj, .skill, .edu')) el.style.setProperty('--d', (i % 3) * .08 + 's');
         el.classList.add('reveal');
