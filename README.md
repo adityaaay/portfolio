@@ -1,6 +1,6 @@
 # Portfolio
 
-Personal site for **Aditya Sharma** — data engineer in New York.
+Personal site for **Aditya Sharma**, New York. Python pipelines, SQL Server reporting and internal data tools.
 
 **Live:** https://adityaaay.github.io/portfolio/
 
@@ -10,11 +10,13 @@ A single static page with no framework, no build step, and no dependencies to
 install — just HTML, CSS, and a small vanilla JS file served straight from
 GitHub Pages. The only external request is the Google Fonts stylesheet.
 
-The layout pairs an asymmetric bento grid (identity, metrics, current role,
-stack) with editorial display typography on a warm dark palette.
+Large quiet type on alternating black and light sections, with motion tied to
+scroll: loose records settle into a grid in the hero, and the featured project's
+match rate climbs as you move through it.
 
-- **Type:** Instrument Serif for display, IBM Plex Sans for body, IBM Plex Mono for labels and data
-- **JS:** scroll-spy navigation, smooth in-page scrolling offset for the fixed header, a mobile menu, and staggered scroll reveals via `IntersectionObserver`
+- **Type:** the system font on Apple devices (San Francisco), Inter elsewhere
+- **JS:** canvas hero, pinned scroll scenes, count-ups, a case-study carousel, scroll-spy navigation and a mobile menu
+- **Illustrations:** the dot grids and bars are drawings, not plotted data
 - **Accessibility:** skip link, visible focus rings, `prefers-reduced-motion` honored, and a mobile nav whose closed state is gated on `pointer-events` so it can never intercept taps while hidden
 
 ## Structure
@@ -23,7 +25,7 @@ stack) with editorial display typography on a warm dark palette.
 .
 ├── index.html                 # the whole page
 ├── css/styles.css             # design tokens + all styling
-├── js/main.js                 # nav, scroll-spy, reveals
+├── js/main.js                 # nav, hero canvas, scroll scenes, carousel
 ├── og-image.png               # 1200x630 social preview card
 ├── Aditya_Sharma_Resume.pdf   # linked from the header and hero
 └── favicon.ico
